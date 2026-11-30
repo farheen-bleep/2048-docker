@@ -26,7 +26,7 @@ This project demonstrates how to package a web application into a Docker contain
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/2048-docker.git
+git clone https://github.com/farheen-bleep/2048-docker.git
 cd 2048-docker
 ```
 
